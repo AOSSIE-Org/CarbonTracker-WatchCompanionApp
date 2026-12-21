@@ -190,6 +190,18 @@ To check code quality before opening a PR, run:
 ./gradlew lint
 ```
 
+### Code Style
+
+CarbonTracker Wear OS follows standard Kotlin and Android conventions.
+
+- Follow the official [Kotlin Coding Conventions](https://kotlinlang.org/docs/coding-conventions.html)
+- Format your code with Android Studio's formatter before committing (**Code > Reformat Code**)
+- Fix Android Lint issues (`./gradlew lint`) before opening a PR, and make sure your changes don't introduce new lint warnings
+- Remove `println`/`Log` debug statements before committing
+- Prefer `val` over `var` for variables that aren't reassigned
+- Avoid blocking the main thread. Run database and Data Layer work off the main thread
+- Follow the existing package structure when adding new files
+
 ## 📱 App Screenshots
 
 |                                                              |                                                              |                                                            |
@@ -203,6 +215,14 @@ To check code quality before opening a PR, run:
 ⭐ Don't forget to star this repository if you find it useful! ⭐
 
 Thank you for considering contributing to this project! Contributions are highly appreciated and welcomed. To ensure smooth collaboration, please refer to our [Contribution Guidelines](./CONTRIBUTING.md).
+
+Project-specific rules:
+
+- Use the [CarbonTracker Discord channel](https://discord.com/channels/1022871757289422898/1500961382831755264) for all project-specific discussion, and post your PR there for visibility.
+- Create an issue first for features, bugs or enhancements, and wait to be assigned before starting work. PRs unrelated to issues may be closed or take longer to review.
+- One contributor per issue (unless specified otherwise). Avoid working on issues assigned to someone, even if they are inactive; inactive issues will be reassigned.
+- Issues should be completed within 5-30 days depending on complexity. If your work takes longer, post updates on Discord; if you can no longer work on an issue, let maintainers know.
+- Use `[WIP]` in your PR title for incomplete PRs. Don't use this as a way to gatekeep; focus on one change until it gets merged.
 
 ## ✨ Maintainers
 
